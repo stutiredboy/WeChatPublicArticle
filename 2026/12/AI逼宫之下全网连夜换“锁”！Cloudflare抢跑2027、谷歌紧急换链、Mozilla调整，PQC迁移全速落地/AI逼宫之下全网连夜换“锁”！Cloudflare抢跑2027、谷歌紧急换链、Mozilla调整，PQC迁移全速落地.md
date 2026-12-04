@@ -5,7 +5,7 @@ source: https://mp.weixin.qq.com/s/dvNBvGRlDC2hu_1BlGD0MA
 images: 11
 ---
 
-![](images/e27d77fd.jpg)
+![](images/e27d77fd.gif)
 
 公钥密码开放社区
 
@@ -41,7 +41,7 @@ Cloudflare CEO 紧急警告，
 
   
 
-![](images/52d481df.jpg)
+![](images/52d481df.png)
 
   
 
@@ -57,7 +57,7 @@ Cloudflare CEO 紧急警告，
 
   
 
-![](images/9f923236.jpg)
+![](images/9f923236.png)
 
   
 
@@ -69,7 +69,7 @@ Cloudflare CEO 紧急警告，
 
   
 
-![](images/04bc8614.jpg)
+![](images/04bc8614.png)
 
   
 
@@ -93,7 +93,7 @@ Cloudflare CEO 紧急警告，
 
   
 
-![](images/864e2efe.jpg)
+![](images/864e2efe.png)
 
   
 
@@ -237,7 +237,7 @@ Cloudflare 在此次公告中披露，在浏览器发起、连向其网络的连
 
   
 
-![](images/76f03e8b.jpg)
+![](images/76f03e8b.png)
 
   
 
@@ -245,7 +245,7 @@ Cloudflare 在此次公告中披露，在浏览器发起、连向其网络的连
 
   
 
-![](images/a9b0524b.jpg)
+![](images/a9b0524b.png)
 
   
 
@@ -336,7 +336,7 @@ CA 在准备新证书，浏览器也没有闲着。
 
   
 
-![](images/a2a6d49d.jpg)
+![](images/a2a6d49d.png)
 
   
 
@@ -502,7 +502,7 @@ RSA 和 ECC 都是传统公钥密码家族的成员，GTS 这次调整，本质�
 
 期待您的加入，让我们共享PKI及网络安全领域的技术趋势与最新动态，与行业大咖、技术专家共同学习、共融交流，一同共建平台、共创价值！
 
-![](images/230b1c15.jpg)
+![](images/230b1c15.gif)
 
 **专题——探索PKI：构建数字世界的安全基石**
 
@@ -558,4 +558,4 @@ RSA 和 ECC 都是传统公钥密码家族的成员，GTS 这次调整，本质�
 
 [探索PKI——什么是文档签名证书？](https://mp.weixin.qq.com/s?__biz=Mzk0MTY1MzA0NQ==&mid=2247487373&idx=1&sn=f95d49b984d47bebecd62422268580ff&chksm=c2ce62d7f5b9ebc191d7da83768f2658394dede3bc19d8006e5456b4c90971162e679009a441&token=2049275405&lang=zh_CN&scene=21#wechat_redirect)
 
-![](images/bc5c7804.jpg)![](images/1356ac15.jpg)
+![](images/bc5c7804.gif)![](images/1356ac15.jpg)
