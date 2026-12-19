@@ -18,7 +18,7 @@ Anthropic在GitHub上悄悄上线了一个名为Rattle的全新编程语言开�
 链接：
 
 https://github.com/anthropics/rattle  
-![](images/ae1b9c1f.jpg)
+![](images/ae1b9c1f.png)
 
 这个项目目前还没有任何官方公开发布会，但核心代码和设计文档已经公开。它的核心逻辑非常明确：既然未来的代码主要由AI生成，那么人类审查代码的方式就必须变成数学证明。Rattle允许AI在生成代码的同时附带数学形式化证明，一路证明到最终落盘的二进制机器码字节。
 
